@@ -1,4 +1,4 @@
-# Mechanical-0x737473
+# 4C53-LongShort
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
 
 **This repository is a Reddit-compliant mirror of our original work.**
@@ -43,4 +43,4 @@ https://github.com/Sentienttradingsociety/STS-Public-Materials
 March 11 2025
 
 ## Last Updated
-28 December 2026
+29 December 2026
